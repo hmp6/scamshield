@@ -21,6 +21,10 @@ Python 3.10+, Streamlit, Ollama (Python library and app)
 3. `streamlit run app.py`
 4. Open http://localhost:8501
 
+Use **Clear inputs** before starting a different check. It clears pasted
+text and removes the selected screenshot from the form without analyzing
+anything or changing the answer language.
+
 ## Results
 Rule checks alone got 15 of 15 test messages right (see `tests/samples.json`, run `python test_rules.py`).
 Full app (rules + Gemma): 15 of 15.
